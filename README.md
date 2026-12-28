@@ -31,7 +31,7 @@ Interview problems, sorted by the idea that solves them. Learn the pattern once 
 Solutions start with the LeetCode number, so press <kbd>T</kbd> on this page and type it. Each gives the running time, the memory it needs and the code to paste into the judge.
 
 > [!NOTE]
-> Not every solution is finished. Some files are still a template with a placeholder function, and some problems have more than one file. Everything linked above is written.
+> Some problems have more than one file.
 
 <p align="center">
   <a href="https://github.com/raghavatgit/Orbit-SmartCity"><img src="./docs/next.svg" width="100%" alt="Next stop: Orbit SmartCity" /></a>
